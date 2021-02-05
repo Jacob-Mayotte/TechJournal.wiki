@@ -16,3 +16,5 @@ I used the ICMP filter, which enabled me to see the ping request I had sent from
 
 I found the MAC addresses within the network packets ethernet II section on wireshark. 
 
+One of the issues that I had run into were how to find my own MAC address. I then asked Professor Reeves and he provided instruction to resort to the ipconfig /all. This provided me my subnet id. This then led to the findings of my MAC address. 
+
