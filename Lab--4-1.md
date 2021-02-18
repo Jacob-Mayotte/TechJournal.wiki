@@ -10,3 +10,6 @@ Matching PCs to switch: Click on the switch, then toggle to config. In the left 
 Enter Sim mode: To enter sim mode on Packet Tracer the user must click the 'simulation mode' button in the bottom right. 
 
 Packet filter: Once the sim panel is up there are two different buttons, 'edit filters' and 'show all/none'. Click the 'show all/None' then 'edit filters', from there you can click whatever desired packet filter you want to observe. 
+
+
+I did not have to many issues with this lab, and I found the filter menu to be very beneficial on Packet Tracer. I also appreciate the visual aspects that Packet Tracer provides. 
